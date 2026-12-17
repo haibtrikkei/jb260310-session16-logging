@@ -89,14 +89,14 @@ services:
       - "8761:8761"
     environment:
       - JAVA_OPTS=-Xms128m -Xmx256m
-    logging:
-      driver: fluentd
-      options:
-        fluentd-address: "tcp://127.0.0.1:24224"
-        tag: "j260310.eureka-service"
-        fluentd-async: "true"
-        fluentd-retry-wait: "1s"
-        fluentd-max-retries: "30"
+#    logging:
+#      driver: fluentd
+#      options:
+#        fluentd-address: "tcp://127.0.0.1:24224"
+#        tag: "j260310.eureka-service"
+#        fluentd-async: "true"
+#        fluentd-retry-wait: "1s"
+#        fluentd-max-retries: "30"
 
     networks:
       - microservices-net
