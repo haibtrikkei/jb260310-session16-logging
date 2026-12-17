@@ -1,0 +1,16 @@
+<configuration>
+    <!-- 1. Tên service định danh -->
+    <property name="service.name" value="order-service"/>
+ 
+    <!-- 2. Console Appender với ECS JSON Encoder -->
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder class="co.elastic.logging.logback.EcsEncoder">
+            <serviceName>${service.name}</serviceName>
+        </encoder>
+    </appender>
+ 
+    <!-- 3. Mức log mặc định của ứng dụng -->
+    <root level="INFO">
+        <appender-ref ref="CONSOLE" />
+    </root>
+</configuration>
